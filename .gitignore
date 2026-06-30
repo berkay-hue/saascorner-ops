@@ -1,0 +1,11 @@
+# Sırlar — asla commit etme
+*.env
+.env*
+*secret*
+*api*key*
+*.key
+*.pem
+credentials*.json
+
+# OS
+.DS_Store
